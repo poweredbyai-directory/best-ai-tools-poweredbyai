@@ -24,6 +24,7 @@ Curated by [PoweredbyAI](https://poweredbyai.app) — a growing directory to dis
 - [Best AI Tools](https://poweredbyai.app/featured/best-ai-tools?utm_source=github&utm_medium=poweredbyai_repo&utm_campaign=best_ai_tools_repo&utm_content=best_ai_tools)
 - [Free AI Tools](https://poweredbyai.app/tools-by-pricing/free?utm_source=github&utm_medium=poweredbyai_repo&utm_campaign=best_ai_tools_repo&utm_content=free_ai_tools)
 - [ChatGPT Alternatives](https://poweredbyai.app/featured/chatgpt-alternatives?utm_source=github&utm_medium=poweredbyai_repo&utm_campaign=best_ai_tools_repo&utm_content=chatgpt_alternatives)
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## AI Tools List
 
