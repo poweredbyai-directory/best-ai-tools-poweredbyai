@@ -2,6 +2,8 @@
 
 Curated by [PoweredByAI](https://poweredbyai.app) · [← Page 13](page-13.md) | [Home](https://github.com/poweredbyai-directory/best-ai-tools-poweredbyai) | [Page 15 →](page-15.md)
 
+_Last updated: 2026-12-24 16:32:46 UTC_
+
 ## AI Tools List
 
 - [My Tithe Calculator](https://poweredbyai.app/project/my-tithe-calculator?utm_source=github&utm_medium=poweredbyai_repo&utm_campaign=tool_promotion&utm_content=my-tithe-calculator_list) — Find your tithe amount with our free online tithe calculator. Whether you need a monthly tithe calculator, tithe percent… | `Free`

@@ -2,6 +2,8 @@
 
 Curated by [PoweredByAI](https://poweredbyai.app) · [← Page 5](page-5.md) | [Home](https://github.com/poweredbyai-directory/best-ai-tools-poweredbyai) | [Page 7 →](page-7.md)
 
+_Last updated: 2026-12-24 16:32:46 UTC_
+
 ## AI Tools List
 
 - [Buska](https://poweredbyai.app/project/buska-2?utm_source=github&utm_medium=poweredbyai_repo&utm_campaign=tool_promotion&utm_content=buska-2_list) — Buska monitors Twitter, Reddit, LinkedIn and 30+ platforms for buying signals in real time. Every mention is AI-scored f…

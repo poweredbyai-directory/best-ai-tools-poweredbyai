@@ -35,6 +35,8 @@ Updated regularly with the newest AI tools from PoweredbyAI — explore **8,084+
 
 Curated by [PoweredByAI](https://poweredbyai.app) · [Home](https://github.com/poweredbyai-directory/best-ai-tools-poweredbyai) | [Page 2 →](page-2.md)
 
+_Last updated: 2026-12-24 16:32:46 UTC_
+
 - [AI Allure](https://poweredbyai.app/project/ai-girlfriend-b8e63514?utm_source=github&utm_medium=poweredbyai_repo&utm_campaign=tool_promotion&utm_content=ai-girlfriend-b8e63514_list) — AI Girlfriend is an adult-oriented virtual companion app that allows users to create a fictional AI girlfriend for priva…
 - [SpicyLab](https://poweredbyai.app/project/spicylab?utm_source=github&utm_medium=poweredbyai_repo&utm_campaign=tool_promotion&utm_content=spicylab_list) — SpicyLab is an AI-powered 18+ adult video generator that allows users to create realistic AI erotic movies from photos i… | `Free`
 - [Dessi AI](https://poweredbyai.app/project/dessi?utm_source=github&utm_medium=poweredbyai_repo&utm_campaign=tool_promotion&utm_content=dessi_list) — Dessi is an AI-powered art generator that creates realistic adult-themed images using advanced machine learning algorith… | `Free`

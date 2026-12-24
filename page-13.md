@@ -2,6 +2,8 @@
 
 Curated by [PoweredByAI](https://poweredbyai.app) · [← Page 12](page-12.md) | [Home](https://github.com/poweredbyai-directory/best-ai-tools-poweredbyai) | [Page 14 →](page-14.md)
 
+_Last updated: 2026-12-24 16:32:46 UTC_
+
 ## AI Tools List
 
 - [Unoscribe](https://poweredbyai.app/project/unoscribe?utm_source=github&utm_medium=poweredbyai_repo&utm_campaign=tool_promotion&utm_content=unoscribe_list) — Unoscribe is a fast, accurate, and secure AI-powered tool designed to transcribe audio and video files into text within…

@@ -2,6 +2,8 @@
 
 Curated by [PoweredByAI](https://poweredbyai.app) · [← Page 15](page-15.md) | [Home](https://github.com/poweredbyai-directory/best-ai-tools-poweredbyai) | [Page 17 →](page-17.md)
 
+_Last updated: 2026-12-24 16:32:46 UTC_
+
 ## AI Tools List
 
 - [Wonder Dev View](https://poweredbyai.app/project/wonder-dev-view?utm_source=github&utm_medium=poweredbyai_repo&utm_campaign=tool_promotion&utm_content=wonder-dev-view_list) — Run Claude Code and Codex on your subscriptions, in parallel worktrees. Have one review the other’s code, then try your…

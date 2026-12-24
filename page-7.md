@@ -2,6 +2,8 @@
 
 Curated by [PoweredByAI](https://poweredbyai.app) · [← Page 6](page-6.md) | [Home](https://github.com/poweredbyai-directory/best-ai-tools-poweredbyai) | [Page 8 →](page-8.md)
 
+_Last updated: 2026-12-24 16:32:46 UTC_
+
 ## AI Tools List
 
 - [Interview Solver](https://poweredbyai.app/project/interview-solver?utm_source=github&utm_medium=poweredbyai_repo&utm_campaign=tool_promotion&utm_content=interview-solver_list) — Interview Solver is an AI Copilot that helps you pass your live coding and system design interviews.  Whether you're a s…

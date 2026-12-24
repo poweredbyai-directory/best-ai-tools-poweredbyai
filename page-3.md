@@ -2,6 +2,8 @@
 
 Curated by [PoweredByAI](https://poweredbyai.app) · [← Page 2](page-2.md) | [Home](https://github.com/poweredbyai-directory/best-ai-tools-poweredbyai) | [Page 4 →](page-4.md)
 
+_Last updated: 2026-12-24 16:32:46 UTC_
+
 ## AI Tools List
 
 - [PVZ Fusion](https://poweredbyai.app/project/pvz-fusion?utm_source=github&utm_medium=poweredbyai_repo&utm_campaign=tool_promotion&utm_content=pvz-fusion_list) — PvZ Fusion introduces a new way to play Plants vs. Zombies, combining classic tower defense mechanics with a brand-new p… | `Free`

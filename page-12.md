@@ -2,6 +2,8 @@
 
 Curated by [PoweredByAI](https://poweredbyai.app) · [← Page 11](page-11.md) | [Home](https://github.com/poweredbyai-directory/best-ai-tools-poweredbyai) | [Page 13 →](page-13.md)
 
+_Last updated: 2026-12-24 16:32:46 UTC_
+
 ## AI Tools List
 
 - [ilha](https://poweredbyai.app/project/ilha?utm_source=github&utm_medium=poweredbyai_repo&utm_campaign=tool_promotion&utm_content=ilha_list) — ilha is a native Mac app that lives in the notch (a small pill on other displays) and shows how much of your Claude Code… | `Free`

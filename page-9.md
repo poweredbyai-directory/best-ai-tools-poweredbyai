@@ -2,6 +2,8 @@
 
 Curated by [PoweredByAI](https://poweredbyai.app) · [← Page 8](page-8.md) | [Home](https://github.com/poweredbyai-directory/best-ai-tools-poweredbyai) | [Page 10 →](page-10.md)
 
+_Last updated: 2026-12-24 16:32:46 UTC_
+
 ## AI Tools List
 
 - [Doctranslate](https://poweredbyai.app/project/doctranslate?utm_source=github&utm_medium=poweredbyai_repo&utm_campaign=tool_promotion&utm_content=doctranslate_list) — DocTranslate.io revolutionizes document translation, combining speed, accuracy, and cost-effectiveness. This powerful to…

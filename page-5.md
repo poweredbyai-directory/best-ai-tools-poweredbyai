@@ -2,6 +2,8 @@
 
 Curated by [PoweredByAI](https://poweredbyai.app) · [← Page 4](page-4.md) | [Home](https://github.com/poweredbyai-directory/best-ai-tools-poweredbyai) | [Page 6 →](page-6.md)
 
+_Last updated: 2026-12-24 16:32:46 UTC_
+
 ## AI Tools List
 
 - [MuckBrass](https://poweredbyai.app/project/muckbrass?utm_source=github&utm_medium=poweredbyai_repo&utm_campaign=tool_promotion&utm_content=muckbrass_list) — MuckBrass brings you closer to great startup ideas by providing a carefully curated list of market-validated startup ide… | `Free`
